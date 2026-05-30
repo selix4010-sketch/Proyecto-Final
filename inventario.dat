@@ -1,18 +1,10 @@
 [
     {
-        "id": 1,
-        "nombre": "Toliman",
-        "variedad": "Caturra",
-        "tueste": "Medio",
-        "precio": 80.0,
-        "gramos": 500
-    },
-    {
-        "id": 2,
+        "id": 4,
         "nombre": "San Juan La Laguna",
-        "variedad": "Geisha",
+        "variedad": "Bourbon",
         "tueste": "Oscuro",
-        "precio": 80.0,
-        "gramos": 500
+        "precio": 20.0,
+        "gramos": 15
     }
 ]
